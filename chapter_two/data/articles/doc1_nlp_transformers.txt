@@ -1,0 +1,24 @@
+How Transformers Changed Natural Language Processing
+
+Category: Technology
+
+For most of its history, natural language processing depended on counting. A model would
+count how often a word appeared in a document, count how often two words appeared next to
+each other, and build a large sparse matrix out of those counts. The approach worked, but
+it treated every word as an isolated symbol. The model had no way of knowing that "court"
+and "tribunal" mean almost the same thing, because the two words never shared a column in
+the matrix.
+
+The transformer architecture replaced those counts with learned vectors. Instead of a
+sparse matrix with one column per word, each word becomes a dense vector of a few hundred
+numbers, and the attention mechanism lets the model decide which other words in the
+sentence matter when interpreting it. A word like "bank" gets a different representation in
+a sentence about rivers than in a sentence about money, because attention reads the whole
+context rather than a fixed window of one or two neighbours.
+
+The practical effect has been dramatic. A single pretrained language model now handles
+translation, summarisation, question answering and classification, tasks that each needed a
+separate hand-built system a decade ago. But the older ideas did not disappear. Term
+frequency, document frequency and smoothing remain the vocabulary in which the newer
+methods are explained, and every student of the field still learns to build a co-occurrence
+matrix by hand before learning to train an embedding.

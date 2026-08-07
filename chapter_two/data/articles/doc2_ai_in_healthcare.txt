@@ -1,0 +1,24 @@
+Hospitals Are Quietly Adopting Language Models
+
+Category: Technology, Health
+
+A doctor finishing a shift in a busy hospital writes notes for every patient seen that day.
+The notes are unstructured text, full of abbreviations and shorthand, and until recently
+almost nothing could be done with them at scale. A language model changes that. Trained on
+medical text, the model reads a discharge summary and extracts the diagnosis, the
+medication and the follow-up date into structured fields that a hospital database can
+actually query.
+
+The gains are real but narrow. Extracting a medication name from a note is a task with a
+correct answer, and a model can be measured against it. Deciding whether a patient should
+receive that medication is not, and no serious hospital lets a model make that call. The
+useful systems sit in the middle: they draft, summarise and flag, while a clinician
+approves.
+
+The risks are equally concrete. A model trained mostly on text from one country carries the
+disease patterns and drug names of that country, and performs worse elsewhere. Patient text
+is among the most sensitive data a hospital holds, so any model that reads it must run
+under strict privacy rules. And a model that produces a fluent, confident summary of a
+patient record it has partly misread is more dangerous than one that fails visibly. For
+now, the technology saves clinicians time on paperwork. That is a smaller claim than the
+marketing makes, and it is still worth a great deal.

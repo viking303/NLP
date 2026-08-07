@@ -1,0 +1,49 @@
+Doc_ID,Category,Rank,Term,TF_IDF,DF,Count_in_Doc
+D1,Technology,1,word,0.037173,1,5
+D1,Technology,2,matrix,0.029739,1,4
+D1,Technology,3,each,0.022304,1,3
+D1,Technology,4,sentence,0.022304,1,3
+D1,Technology,5,words,0.022304,1,3
+D1,Technology,6,model,0.018234,2,4
+D1,Technology,7,appeared,0.014869,1,2
+D1,Technology,8,attention,0.014869,1,2
+D2,"Technology, Health",1,model,0.03191,2,7
+D2,"Technology, Health",2,hospital,0.029739,1,4
+D2,"Technology, Health",3,patient,0.029739,1,4
+D2,"Technology, Health",4,text,0.029739,1,4
+D2,"Technology, Health",5,medication,0.022304,1,3
+D2,"Technology, Health",6,be,0.014869,1,2
+D2,"Technology, Health",7,notes,0.014869,1,2
+D2,"Technology, Health",8,summary,0.014869,1,2
+D3,"Climate, Environment",1,water,0.033648,1,4
+D3,"Climate, Environment",2,ice,0.025236,1,3
+D3,"Climate, Environment",3,adaptation,0.016824,1,2
+D3,"Climate, Environment",4,bridges,0.016824,1,2
+D3,"Climate, Environment",5,lakes,0.016824,1,2
+D3,"Climate, Environment",6,several,0.016824,1,2
+D3,"Climate, Environment",7,nepal,0.015473,2,3
+D3,"Climate, Environment",8,downstream,0.010316,2,2
+D4,"Economy, Energy",1,electricity,0.024323,1,3
+D4,"Economy, Energy",2,arriving,0.016215,1,2
+D4,"Economy, Energy",3,flow,0.016215,1,2
+D4,"Economy, Energy",4,monsoon,0.016215,1,2
+D4,"Economy, Energy",5,raw,0.016215,1,2
+D4,"Economy, Energy",6,revenue,0.016215,1,2
+D4,"Economy, Energy",7,surplus,0.016215,1,2
+D4,"Economy, Energy",8,valuable,0.016215,1,2
+D5,Sports,1,side,0.025355,1,3
+D5,Sports,2,batter,0.016903,1,2
+D5,Sports,3,batting,0.016903,1,2
+D5,Sports,4,followed,0.016903,1,2
+D5,Sports,5,four,0.016903,1,2
+D5,Sports,6,innings,0.016903,1,2
+D5,Sports,7,pitch,0.016903,1,2
+D5,Sports,8,team,0.016903,1,2
+D6,Politics,1,bench,0.038592,1,7
+D6,Politics,2,leadership,0.027566,1,5
+D6,Politics,3,review,0.027566,1,5
+D6,Politics,4,committee,0.022052,1,4
+D6,Politics,5,decision,0.022052,1,4
+D6,Politics,6,justice,0.022052,1,4
+D6,Politics,7,party's,0.022052,1,4
+D6,Politics,8,supreme,0.022052,1,4

@@ -1,0 +1,7 @@
+Doc_ID,Category,Tokens_Read,Vocabulary_Size,New_Words,Pct_New
+D1,Technology,241,149,149,61.8%
+D2,"Technology, Health",482,269,120,49.8%
+D3,"Climate, Environment",695,371,102,47.9%
+D4,"Economy, Energy",916,463,92,41.6%
+D5,Sports,1128,549,86,40.6%
+D6,Politics,1453,658,109,33.5%

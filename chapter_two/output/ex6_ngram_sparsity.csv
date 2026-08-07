@@ -1,0 +1,3 @@
+Model,Distinct_Contexts,Contexts_Seen_Once,Pct_Seen_Once
+Bigram,658,449,68.2%
+Trigram,1305,1212,92.9%

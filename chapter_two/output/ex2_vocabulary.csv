@@ -1,0 +1,7 @@
+Word,Doc_Frequency,Documents
+AI,2,"Doc2, Doc3"
+I,2,"Doc1, Doc2"
+NLP,1,Doc1
+amazing,1,Doc3
+is,1,Doc3
+like,2,"Doc1, Doc2"

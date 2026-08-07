@@ -1,0 +1,17 @@
+I like AI
+
+I like AI most when it is doing something small and verifiable. A model that sorts my
+reading list, extracts the dates from a page of notes, or flags the one paragraph in a long
+document that answers my question is useful every single day, and I can check its work in
+seconds. The large claims are harder to evaluate, and I have learned to be slower about
+them.
+
+The part of AI that I actually study is narrower than the word suggests. It is mostly
+counting, probability and linear algebra applied to text: how likely is this word given the
+previous one, how far apart are these two documents, which term distinguishes this document
+from the rest of the collection. None of that is intelligence in any interesting sense, but
+it is the machinery underneath the systems people call intelligent, and a model that has
+been trained well on it can do a surprising amount.
+
+What I want from the course is the ability to tell the two apart — the part that is a
+solved counting problem, and the part that is genuinely open.

@@ -1,0 +1,7 @@
+Context,Rank,Next_Word,Count,P_next_given_context
+I,1,like,3,0.75
+I,2,love,1,0.25
+like,1,NLP,1,0.3333
+like,2,Python,1,0.3333
+like,3,coffee,1,0.3333
+love,1,NLP,1,1.0

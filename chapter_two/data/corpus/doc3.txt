@@ -1,0 +1,18 @@
+AI is amazing
+
+AI is amazing in the specific sense that it does things nobody could write the rules for.
+No one has ever written down the rules for what makes a sentence sound natural, and yet a
+model trained on enough text produces natural sentences all day. That is a genuinely
+strange result, and it is worth staying surprised by it rather than getting used to it too
+quickly.
+
+It is also amazing how little of the underlying idea is new. Attention is a weighted
+average. Training is derivatives. The embedding that makes a model appear to understand
+that two words mean the same thing is a table of numbers learned by predicting missing
+words, which is a direct descendant of the co-occurrence matrix people were building by
+hand decades ago. The scale is new; the arithmetic mostly is not.
+
+The failures are as instructive as the successes. A model will produce a fluent paragraph
+about a document it has half read, with the same confident tone it uses when it is right,
+and there is nothing in the output that marks the difference. Learning to read that output
+sceptically is part of learning the subject.

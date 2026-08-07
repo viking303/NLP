@@ -1,0 +1,14 @@
+I like NLP
+
+I like NLP because it is the one part of machine learning where the data is something I
+already understand. A pixel means nothing to me on its own, but a sentence does, and when a
+model gets a sentence wrong I can usually see why. The first week of the course we counted
+words in a news article by hand, and the counts alone already told a story: the article was
+about a court, a party and a commission, and the ten most frequent content words said so
+without anyone reading the text.
+
+What keeps me interested is how far the simple methods go. Term frequency is division.
+Document frequency is counting. Put the two together and you get a weighting scheme that
+picks the keywords out of a document with no training data at all. The methods break down
+in obvious places, and the places where they break are what the rest of the field is
+about, but the fact that you can get this far with arithmetic is the part I did not expect.
