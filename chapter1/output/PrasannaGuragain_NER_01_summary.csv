@@ -1,0 +1,7 @@
+Entity_Type,Mentions,Unique_Entities,Description,Share_%
+ORG,14,8,"Companies, agencies, institutions, etc.",43.8
+PERSON,9,9,"People, including fictional",28.1
+DATE,4,3,Absolute or relative dates or periods,12.5
+CARDINAL,2,1,Numerals that do not fall under another type,6.2
+GPE,2,2,"Countries, cities, states",6.2
+LOC,1,1,"Non-GPE locations, mountain ranges, bodies of water",3.1

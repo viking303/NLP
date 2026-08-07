@@ -1,0 +1,33 @@
+Entity,Entity_Type,Description,Start_Char,End_Char
+Supreme Court,ORG,"Companies, agencies, institutions, etc.",2,15
+the Nepali Congress,ORG,"Companies, agencies, institutions, etc.",101,120
+three,CARDINAL,Numerals that do not fall under another type,173,178
+Gagan,GPE,"Countries, cities, states",288,293
+Kumar Thapa,PERSON,"People, including fictional",294,305
+Sher Bahadur Deuba,PERSON,"People, including fictional",493,511
+Purna Bahadur Khadka,PERSON,"People, including fictional",516,536
+Kumar Sharma,PERSON,"People, including fictional",604,616
+Nityananda Pandey,PERSON,"People, including fictional",630,647
+Shreekanta Paudel,PERSON,"People, including fictional",652,669
+Thursday,DATE,Absolute or relative dates or periods,690,698
+the Supreme Court,ORG,"Companies, agencies, institutions, etc.",761,778
+the Deuba-Khadka,ORG,"Companies, agencies, institutions, etc.",838,854
+April 17,DATE,Absolute or relative dates or periods,907,915
+Sharanga Subedi,PERSON,"People, including fictional",946,961
+Nripdhwoj Niraula,LOC,"Non-GPE locations, mountain ranges, bodies of water",966,983
+the Election Commission's,ORG,"Companies, agencies, institutions, etc.",991,1016
+the Nepali Congress,ORG,"Companies, agencies, institutions, etc.",1073,1092
+Thapa,ORG,"Companies, agencies, institutions, etc.",1203,1208
+the Election Commission,ORG,"Companies, agencies, institutions, etc.",1293,1316
+Thapa,ORG,"Companies, agencies, institutions, etc.",1364,1369
+January,DATE,Absolute or relative dates or periods,1433,1440
+Deuba,GPE,"Countries, cities, states",1446,1451
+the Supreme Court,ORG,"Companies, agencies, institutions, etc.",1500,1517
+January,DATE,Absolute or relative dates or periods,1523,1530
+Sunil Kumar,PERSON,"People, including fictional",1558,1569
+Pokharel,PERSON,"People, including fictional",1570,1578
+the Election Commission,ORG,"Companies, agencies, institutions, etc.",1684,1707
+Thapa,ORG,"Companies, agencies, institutions, etc.",1772,1777
+the Supreme Court,ORG,"Companies, agencies, institutions, etc.",1867,1884
+Nepali Congress,ORG,"Companies, agencies, institutions, etc.",1936,1951
+three,CARDINAL,Numerals that do not fall under another type,1992,1997
