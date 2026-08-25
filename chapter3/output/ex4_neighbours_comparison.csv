@@ -1,0 +1,145 @@
+Model,Word,Rank,Neighbour,Cosine
+"word2vec (Brown, 1.16M tokens)",man,1,vain,0.6536
+"word2vec (Brown, 1.16M tokens)",man,2,whereabouts,0.6473
+"word2vec (Brown, 1.16M tokens)",man,3,complain,0.6358
+"word2vec (Brown, 1.16M tokens)",man,4,anta,0.6276
+"word2vec (Brown, 1.16M tokens)",man,5,akin,0.626
+"word2vec (Brown, 1.16M tokens)",man,6,handsome,0.6252
+"word2vec (Brown, 1.16M tokens)",woman,1,girl,0.7668
+"word2vec (Brown, 1.16M tokens)",woman,2,young,0.7425
+"word2vec (Brown, 1.16M tokens)",woman,3,anta,0.7399
+"word2vec (Brown, 1.16M tokens)",woman,4,mother,0.7358
+"word2vec (Brown, 1.16M tokens)",woman,5,loves,0.7255
+"word2vec (Brown, 1.16M tokens)",woman,6,strange,0.7127
+"word2vec (Brown, 1.16M tokens)",king,1,greville,0.7569
+"word2vec (Brown, 1.16M tokens)",king,2,peter,0.7539
+"word2vec (Brown, 1.16M tokens)",king,3,bey,0.7387
+"word2vec (Brown, 1.16M tokens)",king,4,thompson,0.7362
+"word2vec (Brown, 1.16M tokens)",king,5,truman,0.7301
+"word2vec (Brown, 1.16M tokens)",king,6,serge,0.7235
+"word2vec (Brown, 1.16M tokens)",money,1,yow,0.7935
+"word2vec (Brown, 1.16M tokens)",money,2,paid,0.7289
+"word2vec (Brown, 1.16M tokens)",money,3,bills,0.7184
+"word2vec (Brown, 1.16M tokens)",money,4,buys,0.7169
+"word2vec (Brown, 1.16M tokens)",money,5,tuition,0.7115
+"word2vec (Brown, 1.16M tokens)",money,6,pay,0.7068
+"word2vec (Brown, 1.16M tokens)",water,1,ice,0.6936
+"word2vec (Brown, 1.16M tokens)",water,2,flour,0.6773
+"word2vec (Brown, 1.16M tokens)",water,3,interfaces,0.6736
+"word2vec (Brown, 1.16M tokens)",water,4,rinse,0.6601
+"word2vec (Brown, 1.16M tokens)",water,5,cream,0.654
+"word2vec (Brown, 1.16M tokens)",water,6,debris,0.6456
+"word2vec (Brown, 1.16M tokens)",school,1,instructor,0.7592
+"word2vec (Brown, 1.16M tokens)",school,2,graduated,0.7462
+"word2vec (Brown, 1.16M tokens)",school,3,unstructured,0.7295
+"word2vec (Brown, 1.16M tokens)",school,4,retarded,0.7222
+"word2vec (Brown, 1.16M tokens)",school,5,graduate,0.7133
+"word2vec (Brown, 1.16M tokens)",school,6,divinity,0.7116
+"word2vec (Brown, 1.16M tokens)",car,1,garage,0.7349
+"word2vec (Brown, 1.16M tokens)",car,2,parked,0.7273
+"word2vec (Brown, 1.16M tokens)",car,3,hood,0.7261
+"word2vec (Brown, 1.16M tokens)",car,4,wagon,0.719
+"word2vec (Brown, 1.16M tokens)",car,5,bus,0.7172
+"word2vec (Brown, 1.16M tokens)",car,6,truck,0.7148
+"word2vec (Brown, 1.16M tokens)",government,1,rupees,0.7811
+"word2vec (Brown, 1.16M tokens)",government,2,india,0.7798
+"word2vec (Brown, 1.16M tokens)",government,3,belgian,0.7776
+"word2vec (Brown, 1.16M tokens)",government,4,abolish,0.7748
+"word2vec (Brown, 1.16M tokens)",government,5,hereinafter,0.7696
+"word2vec (Brown, 1.16M tokens)",government,6,governments,0.757
+"word2vec (Brown, 1.16M tokens)",monday,1,tuesday,0.8499
+"word2vec (Brown, 1.16M tokens)",monday,2,thursday,0.8206
+"word2vec (Brown, 1.16M tokens)",monday,3,wednesday,0.8103
+"word2vec (Brown, 1.16M tokens)",monday,4,saturday,0.8096
+"word2vec (Brown, 1.16M tokens)",monday,5,plantations,0.7877
+"word2vec (Brown, 1.16M tokens)",monday,6,larry,0.7877
+"word2vec (Brown, 1.16M tokens)",music,1,musical,0.7489
+"word2vec (Brown, 1.16M tokens)",music,2,chords,0.7345
+"word2vec (Brown, 1.16M tokens)",music,3,brahms,0.7217
+"word2vec (Brown, 1.16M tokens)",music,4,songs,0.7138
+"word2vec (Brown, 1.16M tokens)",music,5,lyrics,0.7135
+"word2vec (Brown, 1.16M tokens)",music,6,tunes,0.7066
+"word2vec (Brown, 1.16M tokens)",doctor,1,alex,0.6792
+"word2vec (Brown, 1.16M tokens)",doctor,2,miriam,0.6526
+"word2vec (Brown, 1.16M tokens)",doctor,3,dentist,0.6506
+"word2vec (Brown, 1.16M tokens)",doctor,4,forbes,0.6502
+"word2vec (Brown, 1.16M tokens)",doctor,5,mckinley,0.6398
+"word2vec (Brown, 1.16M tokens)",doctor,6,complained,0.637
+"word2vec (Brown, 1.16M tokens)",war,1,civil,0.6776
+"word2vec (Brown, 1.16M tokens)",war,2,czechoslovakia,0.6556
+"word2vec (Brown, 1.16M tokens)",war,3,depression,0.6473
+"word2vec (Brown, 1.16M tokens)",war,4,revolution,0.6239
+"word2vec (Brown, 1.16M tokens)",war,5,armies,0.6234
+"word2vec (Brown, 1.16M tokens)",war,6,philippi,0.6109
+GloVe 6B-100d,man,1,woman,0.8323
+GloVe 6B-100d,man,2,boy,0.7915
+GloVe 6B-100d,man,3,one,0.7789
+GloVe 6B-100d,man,4,person,0.7527
+GloVe 6B-100d,man,5,another,0.7522
+GloVe 6B-100d,man,6,old,0.7409
+GloVe 6B-100d,woman,1,girl,0.8473
+GloVe 6B-100d,woman,2,man,0.8323
+GloVe 6B-100d,woman,3,mother,0.8276
+GloVe 6B-100d,woman,4,boy,0.7721
+GloVe 6B-100d,woman,5,she,0.7632
+GloVe 6B-100d,woman,6,child,0.7602
+GloVe 6B-100d,king,1,prince,0.7682
+GloVe 6B-100d,king,2,queen,0.7508
+GloVe 6B-100d,king,3,son,0.7021
+GloVe 6B-100d,king,4,brother,0.6986
+GloVe 6B-100d,king,5,monarch,0.6978
+GloVe 6B-100d,king,6,throne,0.692
+GloVe 6B-100d,money,1,funds,0.8508
+GloVe 6B-100d,money,2,cash,0.8485
+GloVe 6B-100d,money,3,fund,0.7595
+GloVe 6B-100d,money,4,paying,0.7415
+GloVe 6B-100d,money,5,pay,0.7408
+GloVe 6B-100d,money,6,paid,0.7345
+GloVe 6B-100d,water,1,natural,0.6996
+GloVe 6B-100d,water,2,dry,0.677
+GloVe 6B-100d,water,3,salt,0.677
+GloVe 6B-100d,water,4,clean,0.6752
+GloVe 6B-100d,water,5,drinking,0.6749
+GloVe 6B-100d,water,6,gas,0.6716
+GloVe 6B-100d,school,1,college,0.8848
+GloVe 6B-100d,school,2,schools,0.8358
+GloVe 6B-100d,school,3,elementary,0.8156
+GloVe 6B-100d,school,4,students,0.803
+GloVe 6B-100d,school,5,student,0.7812
+GloVe 6B-100d,school,6,campus,0.7693
+GloVe 6B-100d,car,1,vehicle,0.8631
+GloVe 6B-100d,car,2,truck,0.8598
+GloVe 6B-100d,car,3,cars,0.8372
+GloVe 6B-100d,car,4,driver,0.8186
+GloVe 6B-100d,car,5,driving,0.7813
+GloVe 6B-100d,car,6,motorcycle,0.7553
+GloVe 6B-100d,government,1,administration,0.7937
+GloVe 6B-100d,government,2,governments,0.7701
+GloVe 6B-100d,government,3,officials,0.759
+GloVe 6B-100d,government,4,authorities,0.7442
+GloVe 6B-100d,government,5,opposition,0.7372
+GloVe 6B-100d,government,6,saying,0.7336
+GloVe 6B-100d,monday,1,tuesday,0.9945
+GloVe 6B-100d,monday,2,thursday,0.994
+GloVe 6B-100d,monday,3,wednesday,0.9925
+GloVe 6B-100d,monday,4,friday,0.9918
+GloVe 6B-100d,monday,5,saturday,0.9209
+GloVe 6B-100d,monday,6,sunday,0.9151
+GloVe 6B-100d,music,1,musical,0.8128
+GloVe 6B-100d,music,2,songs,0.7978
+GloVe 6B-100d,music,3,dance,0.7897
+GloVe 6B-100d,music,4,pop,0.7863
+GloVe 6B-100d,music,5,recording,0.7651
+GloVe 6B-100d,music,6,folk,0.7603
+GloVe 6B-100d,doctor,1,physician,0.7673
+GloVe 6B-100d,doctor,2,nurse,0.7522
+GloVe 6B-100d,doctor,3,dr.,0.7175
+GloVe 6B-100d,doctor,4,doctors,0.7081
+GloVe 6B-100d,doctor,5,patient,0.7074
+GloVe 6B-100d,doctor,6,medical,0.6996
+GloVe 6B-100d,war,1,wars,0.7687
+GloVe 6B-100d,war,2,conflict,0.7661
+GloVe 6B-100d,war,3,invasion,0.743
+GloVe 6B-100d,war,4,military,0.7365
+GloVe 6B-100d,war,5,occupation,0.73
+GloVe 6B-100d,war,6,fighting,0.7257

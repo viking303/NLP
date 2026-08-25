@@ -1,0 +1,6 @@
+Features,Uses embeddings,Dimensions,Accuracy,Macro F1,Fit seconds
+TF-IDF + mean GloVe,yes,13186,0.7785,0.7785,15.5
+TF-IDF 1-2 grams (no embeddings),no,13086,0.776,0.776,3.7
+mean GloVe 100d,yes,100,0.721,0.7209,1.2
+TF-IDF-weighted GloVe 100d,yes,100,0.7155,0.7155,2.3
+"mean word2vec 100d (ours, Brown)",yes,100,0.6815,0.6815,3.8

@@ -1,0 +1,7 @@
+Word,Senses,BERT within-sense,BERT between-sense,Gap,1-NN sense accuracy,Static within-sense,Static between-sense,Static gap
+bank,river / finance,0.7542,0.4258,0.3285,6/6,1.0,1.0,0.0
+bat,animal / sport,0.7585,0.4527,0.3058,6/6,1.0,1.0,0.0
+spring,season / coil,0.7263,0.406,0.3204,6/6,1.0,1.0,0.0
+apple,fruit / company,0.7136,0.453,0.2606,6/6,1.0,1.0,0.0
+plant,factory / botany,0.7111,0.4738,0.2373,6/6,1.0,1.0,0.0
+light,weight / illumination,0.6719,0.4635,0.2084,6/6,1.0,1.0,0.0

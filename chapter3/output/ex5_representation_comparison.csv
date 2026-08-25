@@ -1,0 +1,5 @@
+Representation,Type,Dimensions,Accuracy,Macro F1,Fit seconds
+mean BERT 768d (frozen),"contextual, pre-trained",768,0.7725,0.7719,1.1
+TF-IDF 1-2 grams,no embeddings,3064,0.7225,0.7225,0.5
+"mean word2vec 100d (ours, Brown)","static, in-house",100,0.6825,0.6816,0.4
+mean GloVe 100d,"static, pre-trained",100,0.655,0.6546,0.3

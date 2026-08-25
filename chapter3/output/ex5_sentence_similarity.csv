@@ -1,0 +1,13 @@
+Group,Sentence A,Sentence B,mean GloVe,BERT mean,BERT [CLS]
+paraphrase,the doctor examined the patient carefully,the physician checked the patient thoroughly,0.9685,0.9193,0.9875
+paraphrase,a man is playing a guitar on the street,a musician performs with his guitar outdoors,0.8806,0.7936,0.8897
+paraphrase,the flight was delayed by three hours,the plane took off three hours behind schedu,0.9447,0.7894,0.948
+paraphrase,she bought a new laptop yesterday,she purchased a new computer the day before,0.9502,0.8834,0.9721
+"same topic, different meaning",the dog chased the cat across the garden,the cat chased the dog across the garden,1.0,0.9982,0.9998
+"same topic, different meaning",india won the match against australia,australia won the match against india,1.0,0.9869,0.9923
+"same topic, different meaning",the film was not good at all,the film was really very good,0.9614,0.8626,0.9618
+"same topic, different meaning",he sold his car to his neighbour,his neighbour sold him a car,0.9744,0.9264,0.9795
+unrelated,the doctor examined the patient carefully,glaciers in the himalaya are retreating each,0.7073,0.4638,0.8075
+unrelated,she bought a new laptop yesterday,the supreme court heard the petition on mond,0.778,0.5061,0.9036
+unrelated,a man is playing a guitar on the street,hydropower exports earn foreign currency,0.5101,0.4947,0.768
+unrelated,india won the match against australia,water the plant twice a week,0.7533,0.4895,0.7889

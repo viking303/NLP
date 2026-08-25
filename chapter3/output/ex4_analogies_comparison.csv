@@ -1,0 +1,13 @@
+Model,A,B,C,Expected,Top_1,Top_3,Hit_at_3
+word2vec (Brown),man,king,woman,queen,adoniram,"adoniram, anne, jo",False
+word2vec (Brown),paris,france,london,england,italy,"italy, fisher, received",False
+word2vec (Brown),good,better,bad,worse,dread,"dread, reactionary, nobody",False
+word2vec (Brown),day,days,year,years,years,"years, months, successive",True
+word2vec (Brown),he,his,she,her,slender,"slender, thighs, nodding",False
+word2vec (Brown),small,smaller,large,larger,smallest,"smallest, larger, size",True
+GloVe 6B-100d,man,king,woman,queen,queen,"queen, monarch, throne",True
+GloVe 6B-100d,paris,france,london,england,britain,"britain, england, australia",True
+GloVe 6B-100d,good,better,bad,worse,worse,"worse, too, even",True
+GloVe 6B-100d,day,days,year,years,months,"months, years, ago",True
+GloVe 6B-100d,he,his,she,her,her,"her, mother, wife",True
+GloVe 6B-100d,small,smaller,large,larger,larger,"larger, bigger, huge",True

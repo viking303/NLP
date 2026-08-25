@@ -1,0 +1,3 @@
+Embedding,Vocabulary,Tweet types covered,Tweet tokens covered
+GloVe 6B-100d (6B tokens),"400,001",72.8%,92.2%
+"our word2vec (Brown, 1.16M)","13,366",37.3%,78.4%
