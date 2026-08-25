@@ -1,0 +1,13 @@
+Word,Rank,Predicted_Next,Count,Context_Count,Probability,Distinct_Continuations
+the,1,party's,4,132,0.0303,101
+the,2,model,3,132,0.0227,101
+the,3,glaciers,3,132,0.0227,101
+of,1,the,8,28,0.2857,18
+of,2,a,4,28,0.1429,18
+of,3,its,1,28,0.0357,18
+nepal,1,himalaya,1,5,0.2,5
+nepal,2,now,1,5,0.2,5
+nepal,3,is,1,5,0.2,5
+supreme,1,court,4,4,1.0,1
+climate,1,negotiations,1,2,0.5,2
+climate,2,warms,1,2,0.5,2

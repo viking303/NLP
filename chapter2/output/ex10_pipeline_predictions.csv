@@ -1,0 +1,8 @@
+Word,Next_Word,Count,Probability
+AI,loves,1,1.0
+I,love,2,1.0
+Python,loves,1,1.0
+love,NLP,1,0.5
+love,AI,1,0.5
+loves,Python,1,0.5
+loves,data,1,0.5

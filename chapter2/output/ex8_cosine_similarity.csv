@@ -1,0 +1,5 @@
+Step,Expression,Value
+1. Dot product,0.4*0.5 + 0.2*0.1 + 0.8*0.7,0.78
+2. Magnitude |cat|,sqrt(0.4^2 + 0.2^2 + 0.8^2),0.916515
+2. Magnitude |dog|,sqrt(0.5^2 + 0.1^2 + 0.7^2),0.866025
+3. Cosine similarity,dot / (|cat| * |dog|),0.982708

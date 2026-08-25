@@ -1,0 +1,16 @@
+Word_A,Word_B
+AI,I
+AI,NLP
+AI,Python
+AI,data
+I,NLP
+I,Python
+I,data
+I,loves
+NLP,Python
+NLP,data
+NLP,loves
+Python,data
+Python,love
+data,love
+love,loves

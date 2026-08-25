@@ -1,0 +1,8 @@
+w1,w2,Count_w1_w2,Count_w1,P_w2_given_w1,Fraction
+I,like,3,4,0.75,3/4
+I,love,1,4,0.25,1/4
+You,like,1,1,1.0,1/1
+like,coffee,2,4,0.5,2/4
+like,NLP,1,4,0.25,1/4
+like,Python,1,4,0.25,1/4
+love,NLP,1,1,1.0,1/1

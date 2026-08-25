@@ -1,0 +1,8 @@
+Word,Rank,Predicted_Next,Probability,Count
+I,1,like,0.75,3
+I,2,love,0.25,1
+You,1,like,1.0,1
+like,1,coffee,0.5,2
+like,2,NLP,0.25,1
+like,3,Python,0.25,1
+love,1,NLP,1.0,1
